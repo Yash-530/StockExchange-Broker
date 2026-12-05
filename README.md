@@ -17,7 +17,7 @@
 Micro-Service Architecture
 
 ### Steps to Install
-1. Clone the repository `git clone https://github.com/harsha-0907/stockExchange.git`
+1. Clone the repository `git clone https://github.com/Yash-530/stockExchange.git`
 2. Change directory to the repository `cd stockExchange`
 3. Create Virtual Environment `python3 -m venv .venv`
 4. Activate the virtual environment:
